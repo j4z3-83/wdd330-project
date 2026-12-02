@@ -1,3 +1,8 @@
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
 :root {
     --primary-color: #175411;
     --secondary-color: #a592bf;
@@ -10,7 +15,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -132,6 +136,12 @@ header img {
 
 /* --- MAIN CONTENT STYLES --- */
 
+.page-title {
+    font-size: 3rem;
+    color: var(--text-color1);
+    text-align: center;
+}
+
 canvas {
     position: fixed;
     bottom: 0;
@@ -195,6 +205,7 @@ canvas {
 }
 
 #biomeCard,
+#blockCard,
 #enchantmentCard,
 #itemCard,
 #mobCard,
@@ -209,6 +220,7 @@ canvas {
 }
 
 .biome-entry,
+.block-entry,
 .enchantment-entry,
 .item-entry,
 .mob-entry,
@@ -219,6 +231,7 @@ canvas {
 }
 
 .biome-image,
+.block-image,
 .item-image,
 .mob-image,
 .structure-image,

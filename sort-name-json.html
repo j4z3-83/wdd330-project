@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sort JSON by displayname</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .box {
+            border: 2px dashed #ccc;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h3>Select a JSON file to sort by "displayName"</h3>
+        <input type="file" id="fileInput" accept=".json,application/json" />
+        <p id="status"></p>
+    </div>
+
+    <script>
+        function sortByDisplayName(data) {
+            // Case 1: The JSON is an array of objects: [ { "displayName": "B" }, { "displayName": "A" } ]
+            if (Array.isArray(data)) {
+                return [...data].sort((a, b) => {
+                    const nameA = a?.displayName ?? '';
+                    const nameB = b?.displayName ?? '';
+                    return String(nameA).localeCompare(String(nameB), undefined, { sensitivity: 'base' });
+                });
+            }
+
+            // Case 2: The JSON is an object wrapping an array (e.g., { "items": [ ... ] })
+            if (data !== null && typeof data === 'object') {
+                const result = {};
+                for (const [key, value] of Object.entries(data)) {
+                    result[key] = Array.isArray(value) ? sortByDisplayName(value) : value;
+                }
+                return result;
+            }
+
+            return data;
+        }
+
+        document.getElementById('fileInput').addEventListener('change', async (event) => {
+            const file = event.target.files.item(0);
+            const status = document.getElementById('status');
+            if (!file) return;
+
+            try {
+                const rawText = await file.text();
+                const parsedData = JSON.parse(rawText);
+
+                // Sort by "displayName"
+                const sortedData = sortByDisplayName(parsedData);
+                const formattedJson = JSON.stringify(sortedData, null, 2);
+
+                // Trigger download
+                const blob = new Blob([formattedJson], { type: 'application/json' });
+                const downloadUrl = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = downloadUrl;
+                link.download = `sorted-${file.name}`;
+                link.click();
+                URL.revokeObjectURL(downloadUrl);
+
+                status.textContent = `Done! Downloaded sorted-${file.name}`;
+            } catch (err) {
+                status.textContent = `Error: ${err.message}`;
+            }
+        });
+    </script>
+</body>
+
+</html>

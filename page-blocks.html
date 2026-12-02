@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="./css/small.css" />
   <link rel="stylesheet" href="./css/large.css" />
 
-  <script src="./js/seed-finder.js" type="module"></script>
+  <script src="./js/blocks.js" type="module"></script>
 
   <link rel="icon" href="images/villager-head.ico">
 </head>
@@ -55,7 +55,16 @@
   </header>
   <main>
 
+    <h1 class="page-title">Blocks</h1>
+
+    <div id="blockCard"></div>
+    
     <canvas id="gameCanvas"></canvas>
+    
+    <dialog id="modal">
+      <div id="modalContent"></div>
+      <button id="closeModal">&times;</button>
+    </dialog>
 
   </main>
 

@@ -12,7 +12,7 @@ modal.addEventListener('click', (e) => {
 });
 
 async function getData() {
-    const url = `https://api.astroworldmc.com/api/v1/items`;
+    const url = `./data/items.json`;
     const itemCard = document.getElementById('itemCard');
 
     try {
@@ -29,7 +29,7 @@ async function getData() {
             const item = document.createElement('div');
             const image = document.createElement('img');
             const fileName = entry.name.toLowerCase().replace(/\s+/g, '-');
-            const imagePath = `./images/items/${fileName}.webp`;
+            const imagePath = `https://api.minecraftitems.xyz/api/item/:${entry.name}`;
 
             item.classList.add('mob-entry');
             image.classList.add('mob-image');
@@ -39,8 +39,7 @@ async function getData() {
             image.loading = 'lazy';
 
             item.innerHTML = `
-            <h3>${entry.name}</h3>
-            <p>Type: ${entry.type}</p>
+            <h3>${entry.displayName}</h3>
             `;
 
             item.appendChild(image);
@@ -50,7 +49,6 @@ async function getData() {
                 modalContent.innerHTML = `
                 <h2>${entry.name}</h2>
                 <img src="${imagePath}" alt="${entry.name}" class="modal-image">
-                <p><strong>Description</strong> ${entry.description}</p>
                 <p><strong>Durability:</strong> ${entry.durability}</p>
                 ${entry.foodValue ? `<p><strong>Hunger Value:</strong> ${entry.foodValue.hunger}</p>` : ''}
                 ${entry.foodValue ? `<p><strong>Saturation Value:</strong> ${entry.foodValue.saturation}</p>` : ''}
