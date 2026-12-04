@@ -170,7 +170,7 @@
   {
     "id": 1446,
     "name": "angler_pottery_sherd",
-    "displayName": "Angler Pottery Sherd",
+    "displayName": "Angler Pottery Shard",
     "stackSize": 64
   },
   {
@@ -187,8 +187,8 @@
   },
   {
     "id": 1447,
-    "name": "archer_pottery_sherd",
-    "displayName": "Archer Pottery Sherd",
+    "name": "archer_pottery_shard",
+    "displayName": "Archer Pottery Shard",
     "stackSize": 64
   },
   {
@@ -212,7 +212,7 @@
   {
     "id": 1448,
     "name": "arms_up_pottery_sherd",
-    "displayName": "Arms Up Pottery Sherd",
+    "displayName": "Arms Up Pottery Shard",
     "stackSize": 64
   },
   {
