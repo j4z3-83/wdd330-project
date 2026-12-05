@@ -19,7 +19,7 @@ async function getData() {
             const item = document.createElement('div');
             const image = document.createElement('img');
             const fileName = entry.name.toLowerCase().replace(/\s+/g, '-');
-            const imagePath = `https://api.minecraftitems.xyz/api/item/:${entry.name}`;
+            const imagePath = `https://api.minecraftitems.xyz/api/item/${entry.name}`;
 
             item.classList.add('block-entry');
             image.classList.add('block-image');

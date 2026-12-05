@@ -3,961 +3,1940 @@
     "id": 872,
     "name": "acacia_boat",
     "displayName": "Acacia Boat",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "transport",
+      "boat",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 873,
     "name": "acacia_chest_boat",
     "displayName": "Acacia Boat with Chest",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "transport",
+      "storage",
+      "chest",
+      "boat",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 756,
     "name": "acacia_button",
     "displayName": "Acacia Button",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "redstone",
+      "red",
+      "stone",
+      "button",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 785,
     "name": "acacia_door",
     "displayName": "Acacia Door",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "redstone",
+      "red",
+      "stone",
+      "door",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 349,
     "name": "acacia_fence",
     "displayName": "Acacia Fence",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "fence",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 826,
     "name": "acacia_fence_gate",
     "displayName": "Acacia Fence Gate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "gate",
+      "fence",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 1005,
     "name": "acacia_hanging_sign",
     "displayName": "Acacia Hanging Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "wood",
+      "acacia",
+      "hanging"
+    ]
   },
   {
     "id": 186,
     "name": "acacia_leaves",
     "displayName": "Acacia Leaves",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "leaves",
+      "acacia"
+    ]
   },
   {
     "id": 138,
     "name": "acacia_log",
     "displayName": "Acacia Log",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "wood",
+      "acacia",
+      "log"
+    ]
   },
   {
     "id": 40,
     "name": "acacia_planks",
     "displayName": "Acacia Planks",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "wood",
+      "acacia",
+      "planks"
+    ]
   },
   {
     "id": 772,
     "name": "acacia_pressure_plate",
     "displayName": "Acacia Pressure Plate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "red",
+      "stone",
+      "redstone",
+      "pressure",
+      "plate",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 53,
     "name": "acacia_sapling",
     "displayName": "Acacia Sapling",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "sapling",
+      "acacia"
+    ]
   },
   {
     "id": 306,
     "name": "acacia_shelf",
     "displayName": "Acacia Shelf",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "decoration",
+      "wood",
+      "acacia",
+      "shelf"
+    ]
   },
   {
     "id": 993,
     "name": "acacia_sign",
     "displayName": "Acacia Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 275,
     "name": "acacia_slab",
     "displayName": "Acacia Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "slab",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 446,
     "name": "acacia_stairs",
     "displayName": "Acacia Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "stairs",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 806,
     "name": "acacia_trapdoor",
     "displayName": "Acacia Trapdoor",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "redstone",
+      "red",
+      "stone",
+      "trap",
+      "trapdoor",
+      "door",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 175,
     "name": "acacia_wood",
     "displayName": "Acacia Wood",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "wood",
+      "acacia"
+    ]
   },
   {
     "id": 837,
     "name": "activator_rail",
     "displayName": "Activator Rail",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "red-stone",
+      "redstone",
+      "red",
+      "stone",
+      "transport",
+      "activator",
+      "rail"
+    ]
   },
   {
     "id": 1164,
     "name": "allay_spawn_egg",
     "displayName": "Allay Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 235,
     "name": "allium",
     "displayName": "Allium",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "flower",
+      "magenta"
+    ]
   },
   {
     "id": 1419,
     "name": "amethyst_cluster",
     "displayName": "Amethyst Cluster",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "gem",
+      "amethyst",
+      "cluster"
+    ]
   },
   {
     "id": 903,
     "name": "amethyst_shard",
     "displayName": "Amethyst Shard",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "gem",
+      "amethyst",
+      "shard"
+    ]
   },
   {
     "id": 82,
     "name": "ancient_debris",
     "displayName": "Ancient Debris",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "ore",
+      "ancient-debris",
+      "ancient",
+      "debris"
+    ]
   },
   {
     "id": 6,
     "name": "andesite",
     "displayName": "Andesite",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "stone",
+      "andesite"
+    ]
   },
   {
     "id": 709,
     "name": "andesite_slab",
     "displayName": "Andesite Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "slab",
+      "stone",
+      "andesite"
+    ]
   },
   {
     "id": 692,
     "name": "andesite_stairs",
     "displayName": "Andesite Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "stairs",
+      "stone",
+      "andesite"
+    ]
   },
   {
     "id": 467,
     "name": "andesite_wall",
     "displayName": "Andesite Wall",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "wall",
+      "stone",
+      "andesite"
+    ]
   },
   {
     "id": 1446,
     "name": "angler_pottery_sherd",
     "displayName": "Angler Pottery Shard",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "angler",
+      "pottery",
+      "shard"
+    ]
   },
   {
     "id": 479,
     "name": "anvil",
     "displayName": "Anvil",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "crafting",
+      "anvil"
+    ]
   },
   {
     "id": 894,
     "name": "apple",
     "displayName": "Apple",
-    "stackSize": 64
-  },
-  {
-    "id": 1447,
-    "name": "archer_pottery_shard",
-    "displayName": "Archer Pottery Shard",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "food",
+      "apple"
+    ]
   },
   {
     "id": 890,
     "name": "armadillo_scute",
     "displayName": "Armadillo Scute",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "scute",
+      "armadillo"
+    ]
   },
   {
     "id": 1142,
     "name": "armadillo_spawn_egg",
     "displayName": "Armadillo Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "egg",
+      "spawn"
+    ]
   },
   {
     "id": 1255,
     "name": "armor_stand",
     "displayName": "Armor Stand",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "armor",
+      "stand"
+    ]
   },
   {
     "id": 1448,
     "name": "arms_up_pottery_sherd",
     "displayName": "Arms Up Pottery Shard",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "arms",
+      "up",
+      "pottery",
+      "shard"
+    ]
   },
   {
     "id": 896,
     "name": "arrow",
     "displayName": "Arrow",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "weapon",
+      "arrow"
+    ]
   },
   {
     "id": 1152,
     "name": "axolotl_spawn_egg",
     "displayName": "Axolotl Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 205,
     "name": "azalea",
     "displayName": "Azalea",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "wood",
+      "azalea"
+    ]
   },
   {
     "id": 191,
     "name": "azalea_leaves",
     "displayName": "Azalea Leaves",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "leaves",
+      "azalea"
+    ]
   },
   {
     "id": 236,
     "name": "azure_bluet",
     "displayName": "Azure Bluet",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "flower",
+      "light",
+      "grey",
+      "azure",
+      "bluet"
+    ]
   },
   {
     "id": 1230,
     "name": "baked_potato",
     "displayName": "Baked Potato",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "food",
+      "baked",
+      "potato"
+    ]
   },
   {
     "id": 270,
     "name": "bamboo",
     "displayName": "Bamboo",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "sapling",
+      "bamboo"
+    ]
   },
   {
     "id": 761,
     "name": "bamboo_button",
     "displayName": "Bamboo Button",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "redstone",
+      "red",
+      "stone",
+      "button",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 790,
     "name": "bamboo_door",
     "displayName": "Bamboo Door",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "redstone",
+      "red",
+      "stone",
+      "door",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 354,
     "name": "bamboo_fence",
     "displayName": "Bamboo Fence",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "fence",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 831,
     "name": "bamboo_fence_gate",
     "displayName": "Bamboo Fence Gate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "fence",
+      "gate",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 1010,
     "name": "bamboo_hanging_sign",
     "displayName": "Bamboo Hanging Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "hanging",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 48,
     "name": "bamboo_mosaic",
     "displayName": "Bamboo Mosaic",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "decoration",
+      "mosaic",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 281,
     "name": "bamboo_mosaic_slab",
     "displayName": "Bamboo Mosaic Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "decoration",
+      "mosaic",
+      "slab",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 452,
     "name": "bamboo_mosaic_stairs",
     "displayName": "Bamboo Mosaic Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "decoration",
+      "mosaic",
+      "stairs",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 45,
     "name": "bamboo_planks",
     "displayName": "Bamboo Planks",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "planks",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 777,
     "name": "bamboo_pressure_plate",
     "displayName": "Bamboo Pressure Plate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "pressure",
+      "plate",
+      "red",
+      "stone",
+      "redstone",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 882,
     "name": "bamboo_raft",
     "displayName": "Bamboo Raft",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "boat",
+      "raft",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 883,
     "name": "bamboo_chest_raft",
     "displayName": "Bamboo Raft with Chest",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "boat",
+      "raft",
+      "storage",
+      "chest",
+      "planks",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 307,
     "name": "bamboo_shelf",
     "displayName": "Bamboo Shelf",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "decoration",
+      "wood",
+      "bamboo",
+      "shelf"
+    ]
   },
   {
     "id": 998,
     "name": "bamboo_sign",
     "displayName": "Bamboo Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 280,
     "name": "bamboo_slab",
     "displayName": "Bamboo Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "slab",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 451,
     "name": "bamboo_stairs",
     "displayName": "Bamboo Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "building",
+      "stairs",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 811,
     "name": "bamboo_trapdoor",
     "displayName": "Bamboo Trapdoor",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "trap",
+      "door",
+      "trapdoor",
+      "red",
+      "stone",
+      "redstone",
+      "wood",
+      "bamboo"
+    ]
   },
   {
     "id": 1355,
     "name": "barrel",
     "displayName": "Barrel",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "barrel",
+      "storage"
+    ]
   },
   {
     "id": 363,
     "name": "basalt",
     "displayName": "Basalt",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "basalt",
+      "stone",
+      "building"
+    ]
   },
   {
     "id": 1143,
     "name": "bat_spawn_egg",
     "displayName": "Bat Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 456,
     "name": "beacon",
     "displayName": "Beacon",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "beacon"
+    ]
   },
   {
     "id": 58,
     "name": "bedrock",
     "displayName": "Bedrock",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bed",
+      "rock",
+      "bedrock",
+      "stone"
+    ]
   },
   {
     "id": 1380,
     "name": "bee_nest",
     "displayName": "Bee Nest",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bee",
+      "nest"
+    ]
   },
   {
     "id": 1144,
     "name": "bee_spawn_egg",
     "displayName": "Bee Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 1381,
     "name": "beehive",
     "displayName": "Beehive",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bee",
+      "hive",
+      "beehive"
+    ]
   },
   {
     "id": 1288,
     "name": "beetroot",
     "displayName": "Beetroot",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "food",
+      "beet",
+      "root",
+      "beetroot"
+    ]
   },
   {
     "id": 1289,
     "name": "beetroot_seeds",
     "displayName": "Beetroot Seeds",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "food",
+      "beet",
+      "root",
+      "beetroot",
+      "seed"
+    ]
   },
   {
     "id": 1290,
     "name": "beetroot_soup",
     "displayName": "Beetroot Soup",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "food",
+      "beet",
+      "root",
+      "beetroot",
+      "soup"
+    ]
   },
   {
     "id": 1363,
     "name": "bell",
     "displayName": "Bell",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bell"
+    ]
   },
   {
     "id": 268,
     "name": "big_dripleaf",
     "displayName": "Big Dripleaf",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "leaves",
+      "drip",
+      "leaf",
+      "big",
+      "dripleaf"
+    ]
   },
   {
     "id": 868,
     "name": "birch_boat",
     "displayName": "Birch Boat",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "boat",
+      "wood",
+      "birch"
+    ]
   },
   {
     "id": 869,
     "name": "birch_chest_boat",
     "displayName": "Birch Boat with Chest",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "boat",
+      "wood",
+      "birch",
+      "storage",
+      "chest"
+    ]
   },
   {
     "id": 754,
     "name": "birch_button",
     "displayName": "Birch Button",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "button",
+      "wood",
+      "birch",
+      "red",
+      "stone",
+      "redstone"
+    ]
   },
   {
     "id": 783,
     "name": "birch_door",
     "displayName": "Birch Door",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "door",
+      "wood",
+      "birch",
+      "red",
+      "stone",
+      "redstone"
+    ]
   },
   {
     "id": 347,
     "name": "birch_fence",
     "displayName": "Birch Fence",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "fence",
+      "wood",
+      "birch"
+    ]
   },
   {
     "id": 824,
     "name": "birch_fence_gate",
     "displayName": "Birch Fence Gate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "fence",
+      "wood",
+      "birch",
+      "gate"
+    ]
   },
   {
     "id": 1003,
     "name": "birch_hanging_sign",
     "displayName": "Birch Hanging Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "wood",
+      "birch",
+      "hanging"
+    ]
   },
   {
     "id": 184,
     "name": "birch_leaves",
     "displayName": "Birch Leaves",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "leaves",
+      "wood",
+      "birch"
+    ]
   },
   {
     "id": 136,
     "name": "birch_log",
     "displayName": "Birch Log",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "log",
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 38,
     "name": "birch_planks",
     "displayName": "Birch Planks",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plank",
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 770,
     "name": "birch_pressure_plate",
     "displayName": "Birch Pressure Plate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "pressure",
+      "plate",
+      "wood",
+      "birch",
+      "red",
+      "stone",
+      "redstone"
+    ]
   },
   {
     "id": 51,
     "name": "birch_sapling",
     "displayName": "Birch Sapling",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "plant",
+      "wood",
+      "birch",
+      "sapling"
+    ]
   },
   {
     "id": 308,
     "name": "birch_shelf",
     "displayName": "Birch Shelf",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "shelf",
+      "wood",
+      "birch",
+      "decoration",
+      "building"
+    ]
   },
   {
     "id": 991,
     "name": "birch_sign",
     "displayName": "Birch Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "sign",
+      "wood",
+      "birch"
+    ]
   },
   {
     "id": 273,
     "name": "birch_slab",
     "displayName": "Birch Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "slab",
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 444,
     "name": "birch_stairs",
     "displayName": "Birch Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "stairs",
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 804,
     "name": "birch_trapdoor",
     "displayName": "Birch Trapdoor",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "trap",
+      "door",
+      "trapdoor",
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 173,
     "name": "birch_wood",
     "displayName": "Birch Wood",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "wood",
+      "birch",
+      "building"
+    ]
   },
   {
     "id": 1282,
     "name": "black_banner",
     "displayName": "Black Banner",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "black",
+      "dyed",
+      "bannner",
+      "dye"
+    ]
   },
   {
     "id": 1102,
     "name": "black_bed",
     "displayName": "Black Bed",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "black",
+      "dyed",
+      "bed",
+      "dye"
+    ]
   },
   {
     "id": 1053,
     "name": "black_bundle",
     "displayName": "Black Bundle",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "black",
+      "dyed",
+      "bundle",
+      "storage",
+      "dye"
+    ]
   },
   {
     "id": 1415,
     "name": "black_candle",
     "displayName": "Black Candle",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "candle",
+      "decoration",
+      "light",
+      "dye"
+    ]
   },
   {
     "id": 521,
     "name": "black_carpet",
     "displayName": "Black Carpet",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "carpet",
+      "decoration",
+      "floor",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 630,
     "name": "black_concrete",
     "displayName": "Black Concrete",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "concrete",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 646,
     "name": "black_concrete_powder",
     "displayName": "Black Concrete Powder",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "concrete",
+      "powder",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 1082,
     "name": "black_dye",
     "displayName": "Black Dye",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dye"
+    ]
   },
   {
     "id": 614,
     "name": "black_glazed_terracotta",
     "displayName": "Black Glazed Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "terracotta",
+      "glazed",
+      "building",
+      "decoration",
+      "dye"
+    ]
   },
   {
     "id": 854,
     "name": "black_harness",
     "displayName": "Black Harness",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "black",
+      "dyed",
+      "harness",
+      "dye"
+    ]
   },
   {
     "id": 598,
     "name": "black_shulker_box",
     "displayName": "Black Shulker Box",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "black",
+      "dyed",
+      "shulker",
+      "box",
+      "shulkerbox",
+      "dye",
+      "storage"
+    ]
   },
   {
     "id": 546,
     "name": "black_stained_glass",
     "displayName": "Black Stained Glass",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "stained",
+      "glass",
+      "window",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 562,
     "name": "black_stained_glass_pane",
     "displayName": "Black Stained Glass Pane",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "stained",
+      "glass",
+      "window",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 502,
     "name": "black_terracotta",
     "displayName": "Black Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "terracotta",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 228,
     "name": "black_wool",
     "displayName": "Black Wool",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "dyed",
+      "wool",
+      "building",
+      "dye"
+    ]
   },
   {
     "id": 1386,
     "name": "blackstone",
     "displayName": "Blackstone",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "stone",
+      "building",
+      "blackstone"
+    ]
   },
   {
     "id": 1387,
     "name": "blackstone_slab",
     "displayName": "Blackstone Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "stone",
+      "building",
+      "blackstone",
+      "slab"
+    ]
   },
   {
     "id": 1388,
     "name": "blackstone_stairs",
     "displayName": "Blackstone Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "stone",
+      "building",
+      "blackstone",
+      "stairs"
+    ]
   },
   {
     "id": 472,
     "name": "blackstone_wall",
     "displayName": "Blackstone Wall",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "black",
+      "stone",
+      "building",
+      "blackstone",
+      "wall"
+    ]
   },
   {
     "id": 1449,
     "name": "blade_pottery_sherd",
     "displayName": "Blade Pottery Sherd",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "pottery",
+      "shard"
+    ]
   },
   {
     "id": 1357,
     "name": "blast_furnace",
     "displayName": "Blast Furnace",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blast",
+      "furnace",
+      "craftinng"
+    ]
   },
   {
     "id": 1125,
     "name": "blaze_powder",
     "displayName": "Blaze Powder",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blaze",
+      "powder",
+      "fuel",
+      "potion"
+    ]
   },
   {
     "id": 1117,
     "name": "blaze_rod",
     "displayName": "Blaze Rod",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blaze",
+      "rod"
+    ]
   },
   {
     "id": 1204,
     "name": "blaze_spawn_egg",
     "displayName": "Blaze Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 88,
     "name": "amethyst_block",
     "displayName": "Block of Amethyst",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "amethyst",
+      "gem",
+      "building",
+      "decoration"
+    ]
   },
   {
     "id": 147,
     "name": "bamboo_block",
     "displayName": "Block of Bamboo",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "wood",
+      "building",
+      "bamboo"
+    ]
   },
   {
     "id": 83,
     "name": "coal_block",
     "displayName": "Block of Coal",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "coal",
+      "building",
+      "fuel"
+    ]
   },
   {
     "id": 91,
     "name": "copper_block",
     "displayName": "Block of Copper",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "building",
+      "copper"
+    ]
   },
   {
     "id": 93,
     "name": "diamond_block",
     "displayName": "Block of Diamond",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "gem",
+      "diamond",
+      "building"
+    ]
   },
   {
     "id": 441,
     "name": "emerald_block",
     "displayName": "Block of Emerald",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "gem",
+      "emerald",
+      "building"
+    ]
   },
   {
     "id": 92,
     "name": "gold_block",
     "displayName": "Block of Gold",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "gold",
+      "building"
+    ]
   },
   {
     "id": 90,
     "name": "iron_block",
     "displayName": "Block of Iron",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "iron",
+      "building"
+    ]
   },
   {
     "id": 197,
     "name": "lapis_block",
     "displayName": "Block of Lapis Lazuli",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "gem",
+      "lapis",
+      "building"
+    ]
   },
   {
     "id": 94,
     "name": "netherite_block",
     "displayName": "Block of Netherite",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "ore",
+      "netherite",
+      "building"
+    ]
   },
   {
     "id": 483,
     "name": "quartz_block",
     "displayName": "Block of Quartz",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "ore",
+      "quartz",
+      "building"
+    ]
   },
   {
     "id": 85,
     "name": "raw_copper_block",
     "displayName": "Block of Raw Copper",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "copper",
+      "raw",
+      "building"
+    ]
   },
   {
     "id": 86,
     "name": "raw_gold_block",
     "displayName": "Block of Raw Gold",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "gold",
+      "raw",
+      "building"
+    ]
   },
   {
     "id": 84,
     "name": "raw_iron_block",
     "displayName": "Block of Raw Iron",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "metal",
+      "iron",
+      "raw",
+      "building"
+    ]
   },
   {
     "id": 720,
     "name": "redstone_block",
     "displayName": "Block of Redstone",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "red",
+      "stone",
+      "redstone"
+    ]
   },
   {
     "id": 414,
     "name": "resin_block",
     "displayName": "Block of Resin",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "resin",
+      "building"
+    ]
   },
   {
     "id": 170,
     "name": "stripped_bamboo_block",
     "displayName": "Block of Stripped Bamboo",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "block",
+      "wood",
+      "bamboo",
+      "stripped"
+    ]
   },
   {
     "id": 1278,
     "name": "blue_banner",
     "displayName": "Blue Banner",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "blue",
+      "banner",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1098,
     "name": "blue_bed",
     "displayName": "Blue Bed",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "blue",
+      "bed",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1049,
     "name": "blue_bundle",
     "displayName": "Blue Bundle",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "blue",
+      "bundle",
+      "storage",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1411,
     "name": "blue_candle",
     "displayName": "Blue Candle",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "candle",
+      "decoration",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 517,
     "name": "blue_carpet",
     "displayName": "Blue Carpet",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "carpet",
+      "decoration",
+      "building",
+      "floor",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 626,
     "name": "blue_concrete",
     "displayName": "Blue Concrete",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "concrete",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 642,
     "name": "blue_concrete_powder",
     "displayName": "Blue Concrete Powder",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "concrete",
+      "powder",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1078,
     "name": "blue_dye",
     "displayName": "Blue Dye",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1033,
     "name": "blue_egg",
     "displayName": "Blue Egg",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "blue",
+      "egg",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 610,
     "name": "blue_glazed_terracotta",
     "displayName": "Blue Glazed Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "glazed",
+      "terracotta",
+      "decoration",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 850,
     "name": "blue_harness",
     "displayName": "Blue Harness",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "blue",
+      "harness",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 680,
     "name": "blue_ice",
     "displayName": "Blue Ice",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "ice",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 234,
     "name": "blue_orchid",
     "displayName": "Blue Orchid",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "orchid",
+      "plant",
+      "flower"
+    ]
   },
   {
     "id": 594,
     "name": "blue_shulker_box",
     "displayName": "Blue Shulker Box",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "blue",
+      "shulker",
+      "box",
+      "shulkerbox",
+      "dye",
+      "sotrage"
+    ]
   },
   {
     "id": 542,
     "name": "blue_stained_glass",
     "displayName": "Blue Stained Glass",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "stained",
+      "glass",
+      "window",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 558,
     "name": "blue_stained_glass_pane",
     "displayName": "Blue Stained Glass Pane",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "stained",
+      "glass",
+      "pane",
+      "window",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 498,
     "name": "blue_terracotta",
     "displayName": "Blue Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "terracotta",
+      "stone",
+      "dye",
+      "dyed",
+      "building"
+    ]
   },
   {
     "id": 224,
     "name": "blue_wool",
     "displayName": "Blue Wool",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "blue",
+      "wool",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1173,
     "name": "bogged_spawn_egg",
     "displayName": "Bogged Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 1445,
     "name": "bolt_armor_trim_smithing_template",
     "displayName": "Bolt Armor Trim",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bolt",
+      "armor",
+      "trim",
+      "smithing",
+      "template"
+    ]
   },
   {
     "id": 1084,
     "name": "bone",
     "displayName": "Bone",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bone",
+      "drop"
+    ]
   },
   {
     "id": 580,
     "name": "bone_block",
     "displayName": "Bone Block",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bone",
+      "block",
+      "building"
+    ]
   },
   {
     "id": 1083,
     "name": "bone_meal",
     "displayName": "Bone Meal",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bone",
+      "meal",
+      "crafting"
+    ]
   },
   {
     "id": 1030,
     "name": "book",
     "displayName": "Book",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "book",
+      "crafting",
+      "enchanting"
+    ]
   },
   {
     "id": 1221,
     "name": "writable_book",
     "displayName": "Book and Quill",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "book",
+      "crafting",
+      "enchanting"
+    ]
   },
   {
     "id": 318,
     "name": "bookshelf",
     "displayName": "Bookshelf",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "book",
+      "shelf",
+      "decoration"
+    ]
   },
   {
     "id": 1352,
     "name": "bordure_indented_banner_pattern",
     "displayName": "Bordure Indented Banner Pattern",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "bordure",
+      "indented",
+      "banner",
+      "pattern"
+    ]
   },
   {
     "id": 1218,
     "name": "experience_bottle",
     "displayName": "Bottle o' Enchanting",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "experience",
+      "bottle"
+    ]
   },
   {
     "id": 895,
@@ -969,199 +1948,400 @@
       "durability",
       "vanishing"
     ],
-    "maxDurability": 384
+    "maxDurability": 384,
+    "type": [
+      "bow",
+      "weapon"
+    ]
   },
   {
     "id": 893,
     "name": "bowl",
     "displayName": "Bowl",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bowl",
+      "fuel"
+    ]
   },
   {
     "id": 661,
     "name": "brain_coral",
     "displayName": "Brain Coral",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brain",
+      "coral"
+    ]
   },
   {
     "id": 656,
     "name": "brain_coral_block",
     "displayName": "Brain Coral Block",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brain",
+      "coral",
+      "block",
+      "building"
+    ]
   },
   {
     "id": 671,
     "name": "brain_coral_fan",
     "displayName": "Brain Coral Fan",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brain",
+      "coral",
+      "fan"
+    ]
   },
   {
     "id": 954,
     "name": "bread",
     "displayName": "Bread",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "bread",
+      "food"
+    ]
   },
   {
     "id": 1223,
     "name": "breeze_rod",
     "displayName": "Breeze Rod",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "breeze",
+      "rod"
+    ]
   },
   {
     "id": 1189,
     "name": "breeze_spawn_egg",
     "displayName": "Breeze Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "spawn",
+      "egg"
+    ]
   },
   {
     "id": 1450,
     "name": "brewer_pottery_sherd",
     "displayName": "Brewer Pottery Sherd",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brewer",
+      "pottery",
+      "shard"
+    ]
   },
   {
     "id": 1127,
     "name": "brewing_stand",
     "displayName": "Brewing Stand",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brewing",
+      "stand",
+      "potion"
+    ]
   },
   {
     "id": 1026,
     "name": "brick",
     "displayName": "Brick",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "crafting",
+      "brick"
+    ]
   },
   {
     "id": 290,
     "name": "brick_slab",
     "displayName": "Brick Slab",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brick",
+      "stone",
+      "building",
+      "slab"
+    ]
   },
   {
     "id": 420,
     "name": "brick_stairs",
     "displayName": "Brick Stairs",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brick",
+      "stone",
+      "building",
+      "stairs"
+    ]
   },
   {
     "id": 459,
     "name": "brick_wall",
     "displayName": "Brick Wall",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brick",
+      "stone",
+      "wall"
+    ]
   },
   {
     "id": 305,
     "name": "bricks",
     "displayName": "Bricks",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brick",
+      "stone",
+      "building"
+    ]
   },
   {
     "id": 1279,
     "name": "brown_banner",
     "displayName": "Brown Banner",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "brown",
+      "banner",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 1099,
     "name": "brown_bed",
     "displayName": "Brown Bed",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "brown",
+      "bed",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 1050,
     "name": "brown_bundle",
     "displayName": "Brown Bundle",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "brown",
+      "bundle",
+      "storage",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 1412,
     "name": "brown_candle",
     "displayName": "Brown Candle",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "candle",
+      "decoration",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 518,
     "name": "brown_carpet",
     "displayName": "Brown Carpet",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "carpet",
+      "decoration",
+      "floor",
+      "building",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 627,
     "name": "brown_concrete",
     "displayName": "Brown Concrete",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "concrete",
+      "building",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 643,
     "name": "brown_concrete_powder",
     "displayName": "Brown Concrete Powder",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "concrete",
+      "powder",
+      "building",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 1079,
     "name": "brown_dye",
     "displayName": "Brown Dye",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 1034,
     "name": "brown_egg",
     "displayName": "Brown Egg",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": [
+      "brown",
+      "egg",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 611,
     "name": "brown_glazed_terracotta",
     "displayName": "Brown Glazed Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "glazed",
+      "terracotta",
+      "decoration",
+      "building",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 851,
     "name": "brown_harness",
     "displayName": "Brown Harness",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "brown",
+      "harness",
+      "dyed",
+      "dye"
+    ]
   },
   {
     "id": 248,
     "name": "brown_mushroom",
     "displayName": "Brown Mushroom",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "mushroom",
+      "food",
+      "brewing",
+      "decoration"
+    ]
   },
   {
     "id": 388,
     "name": "brown_mushroom_block",
     "displayName": "Brown Mushroom Block",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "mushroom",
+      "block"
+    ]
   },
   {
     "id": 595,
     "name": "brown_shulker_box",
     "displayName": "Brown Shulker Box",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": [
+      "brown",
+      "shulker",
+      "box",
+      "shulkerbox",
+      "dye",
+      "dyed",
+      "storage"
+    ]
   },
   {
     "id": 543,
     "name": "brown_stained_glass",
     "displayName": "Brown Stained Glass",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "stained",
+      "glass",
+      "window",
+      "dye",
+      "dyed",
+      "building"
+    ]
   },
   {
     "id": 559,
     "name": "brown_stained_glass_pane",
     "displayName": "Brown Stained Glass Pane",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "stained",
+      "glass",
+      "window",
+      "pane",
+      "dye",
+      "dyed",
+      "building"
+    ]
   },
   {
     "id": 499,
     "name": "brown_terracotta",
     "displayName": "Brown Terracotta",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "terracotta",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 225,
     "name": "brown_wool",
     "displayName": "Brown Wool",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": [
+      "brown",
+      "wool",
+      "building",
+      "dye",
+      "dyed"
+    ]
   },
   {
     "id": 1426,
@@ -1172,7 +2352,11 @@
       "durability",
       "vanishing"
     ],
-    "maxDurability": 64
+    "maxDurability": 64,
+    "type": [
+      "brush",
+      "tool"
+    ]
   },
   {
     "id": 662,
@@ -1349,25 +2533,29 @@
     "id": 1139,
     "name": "cat_spawn_egg",
     "displayName": "Cat Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "spawn-eggs"
   },
   {
     "id": 1128,
     "name": "cauldron",
     "displayName": "Cauldron",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "crafting"
   },
   {
     "id": 1187,
     "name": "cave_spider_spawn_egg",
     "displayName": "Cave Spider Spawn Egg",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "spawn-eggs"
   },
   {
     "id": 575,
     "name": "chain_command_block",
     "displayName": "Chain Command Block",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "misc"
   },
   {
     "id": 966,
@@ -1384,7 +2572,8 @@
     "repairWith": [
       "iron_ingot"
     ],
-    "maxDurability": 195
+    "maxDurability": 195,
+    "type": "armor"
   },
   {
     "id": 964,
@@ -1400,7 +2589,8 @@
     "repairWith": [
       "iron_ingot"
     ],
-    "maxDurability": 240
+    "maxDurability": 240,
+    "type": "armor"
   },
   {
     "id": 963,
@@ -1417,7 +2607,8 @@
     "repairWith": [
       "iron_ingot"
     ],
-    "maxDurability": 165
+    "maxDurability": 165,
+    "type": "armor"
   },
   {
     "id": 965,
@@ -1434,55 +2625,64 @@
     "repairWith": [
       "iron_ingot"
     ],
-    "maxDurability": 225
+    "maxDurability": 225,
+    "type": "armor"
   },
   {
     "id": 898,
     "name": "charcoal",
     "displayName": "Charcoal",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "misc"
   },
   {
     "id": 874,
     "name": "cherry_boat",
     "displayName": "Cherry Boat",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": "transport"
   },
   {
     "id": 875,
     "name": "cherry_chest_boat",
     "displayName": "Cherry Boat with Chest",
-    "stackSize": 1
+    "stackSize": 1,
+    "type": "transport"
   },
   {
     "id": 757,
     "name": "cherry_button",
     "displayName": "Cherry Button",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "red-stone"
   },
   {
     "id": 786,
     "name": "cherry_door",
     "displayName": "Cherry Door",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "door"
   },
   {
     "id": 350,
     "name": "cherry_fence",
     "displayName": "Cherry Fence",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "fence"
   },
   {
     "id": 827,
     "name": "cherry_fence_gate",
     "displayName": "Cherry Fence Gate",
-    "stackSize": 64
+    "stackSize": 64,
+    "type": "fence"
   },
   {
     "id": 1006,
     "name": "cherry_hanging_sign",
     "displayName": "Cherry Hanging Sign",
-    "stackSize": 16
+    "stackSize": 16,
+    "type": "sign"
   },
   {
     "id": 187,
